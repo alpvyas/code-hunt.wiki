@@ -14,8 +14,8 @@ _Minimum Viable Product Feature List_
 * each link to product redirects to template page filled in with variable info
 * on page, has description, link to video, comments, tag for programming language
 ## 4. Profile Page
-*Logged in users can add links
-*Logged in users have profile page with Name, bio, id, username, posted links
+* Logged in users can add links
+* Logged in users have profile page with Name, bio, id, username, posted links
 ## 5. Product Discussion
 * Comment section on each link page
 ## 6. Search (Users or Products
