@@ -1,3 +1,19 @@
+
+| Features |
+|----------|
+| [Login](#Login) |
+| [Signup](#Signup) |
+| [Demo User](#Demo-User) |
+| [Logout](#Logout) |
+| [User Home Page](#User Home Page) |
+| [User Profile Page](#User Profile Page) |
+| [Search](#Search) |
+| [Selected Link Page](#Selected Link Page) |
+| [](#) |
+
+
+
+
 ## Login
 
 As an **unauthorized user**, I want to **be able to login to the website via
@@ -193,16 +209,16 @@ As a **logged-in user on any page**, I want to ** have a search bar at the top o
    - **When** I click on a link that has been queried
    - **Then** I will be redirected to the link page that contains complete info about the link selected
 
-### Selected Link Page
+## Selected Link Page
 
 As a **logged-in user**, I want to ** select a link and have detailed info be displayed about the link **, so that I can **easily view the link and post a comment about it**.
 
-## Questions
+### Questions
 
 - What happens if a user clicks on video link?
 - What info will be displayed on a selected video link page?
 
-## Acceptance Criteria
+### Acceptance Criteria
 
 1. **Given** that I'm a logged-in user
    - **When** I click on a video link.
