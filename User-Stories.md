@@ -135,16 +135,79 @@ As a **logged-in user**, I want to **be able to see all the links**, so that I c
 
 ### Acceptance Criteria
 
-
+1. **Given** that I'm a signed up user
+   - **When** I log in
+   - **Then** I will be directed to the /home route where I will see all the video links
+2. **Given** that I'm a logged-in user
+   - **When** I want to see all the video links filtered by category
+   - **Then** I will be able to click on the select category link on the navbar and select the category desired from the drop down list
+3. **Given** that I'm a logged-in user
+   - **When** I want to post a link
+   - **Then** I can click on the post link on the navbar which will redirect me to the /form route where I can add my link and info regarding my post
 
 ## User Profile Page
 
-As a **logged-in user**, I want to **be able to see all the chirps that I
-created**, so that I can **browse through all my thoughts I shared with the
-other users on Code Hunt**.
+As a **logged-in user**, I want to **be able to see all the posts that I
+created**, so that I can **browse through all my links I shared on Code Hunt**.
 
-As a **logged-in user**, I want to **be able to see all the chirps for a single
-user other than myself**, so that I can **browse through all the thoughts for
-the user that I'm interested in knowing more about at the moment**.
+### Questions
 
-...Questions and Acceptance Criteria
+- How do navigate to my profile page?
+- How do I see all the posts that I shared with Code Hunt?
+
+### Acceptance Criteria
+
+1. **Given** that I'm a logged in user
+   - **When** I want to navigate to my profile page
+   - **Then** I will click on the profile link on the very right of the navbar.
+2. **Given** that I'm a logged in user 
+   - **When** I want to see all the posts that I shared with Code Hunt
+   - **Then** I will navigate to my profile page where I will be able to see all the links that I posted
+
+## Search
+
+As a **logged-in user on any page**, I want to ** have a search bar at the top of the page**, so that I can **easily look for links by category and have them appear on the page**.
+
+### Questions
+
+- What happens if a user clicks on the search bar?
+- What happens when a user submits a query?
+- What happens if no links match the query?
+- What happens if I click on a link that has been queried?
+
+### Acceptance Criteria
+
+1. **Given** that I'm a logged-in user
+   - **When** I look at the top of any page
+   - **Then** a search bar should be available for me to submit queries
+2. **Given** that I'm a logged-in user
+   - **When** I click on the search bar
+   - **Then** I will be able to type my search query
+3. **Given** that I'm a logged-in user
+   - **When** I click on submit to right of the search bar after I type my search query
+   - **Then** The website will submit a request to the API, gather all the links that fit that query, and then show those links on the page
+4. **Given** that I'm a logged-in user
+   - **When** I submit a search query that does not exist
+   - **Then** No links will appear on the page, and instead some text will show up alerting the user that no matches were found.
+5. **Given** that I'm a logged-in user
+   - **When** I click on a link that has been queried
+   - **Then** I will be redirected to the link page that contains complete info about the link selected
+
+### Selected Link Page
+
+As a **logged-in user**, I want to ** select a link and have detailed info be displayed about the link **, so that I can **easily view the link and post a comment about it**.
+
+## Questions
+
+- What happens if a user clicks on video link?
+- What info will be displayed on a selected video link page?
+
+## Acceptance Criteria
+
+1. **Given** that I'm a logged-in user
+   - **When** I click on a video link.
+   - **Then** I will be redirected to the video link page that contains complete info about the link selected
+2. **Given** that I'm a logged-in user
+   - **When** I'm on a selected video link page
+   - **Then** I will be to see all the comments/reviews about the video, the category of the video, and view link to view the video
+
