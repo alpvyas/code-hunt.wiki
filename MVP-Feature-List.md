@@ -19,7 +19,7 @@ _Minimum Viable Product Feature List_
 ## 5. Product Discussion
 * Comment section on each link page
 ## 6. Search (Users or Products
-* home page filtered by either search bar or category select
+* Home page filtered by either search bar or category select
 ## 7. (Bonus) Collections
 
 ## 8. (Bonus) Upvotes and Tags
