@@ -1,4 +1,5 @@
 _Minimum Viable Product Feature List_
+Website Outline: https://imgur.com/a/JHfqbAE
 # Code Hunt
 ## 1. Hosting on Heroku
 * Hosted on a live link
