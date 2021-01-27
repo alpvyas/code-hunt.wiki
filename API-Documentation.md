@@ -1,0 +1,1 @@
+The Code Hunt API is organized around REST.
