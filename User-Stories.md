@@ -5,10 +5,10 @@
 | [Signup](#Signup) |
 | [Demo User](#Demo-User) |
 | [Logout](#Logout) |
-| [User Home Page](#User Home Page) |
-| [User Profile Page](#User Profile Page) |
+| [User Home Page](#User-Home-Page) |
+| [User Profile Page](#User-Profile-Page) |
 | [Search](#Search) |
-| [Selected Link Page](#Selected Link Page) |
+| [Selected Link Page](#Selected-Link-Page) |
 | [](#) |
 
 
