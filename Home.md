@@ -1,7 +1,7 @@
 Welcome to the Code Hunt wiki!
 Code Hunt, a [Product Hunt](https://www.producthunt.com/) clone, is an app designed to provide video links about coding languages.
 
-## [Feature List](./Feature-List)
+## [Feature List](./MVP-Feature-List)
 List of features needed for the minimum viable product (MVP).
 
 ## [User Stories and Acceptance Criteria](./User-Stories)
