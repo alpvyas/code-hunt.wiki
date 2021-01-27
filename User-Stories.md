@@ -43,8 +43,8 @@ a form**, so that I can **access my private information**.
    - **When** I refresh the homepage at the `/home` route
    - **Then** I will still be logged in
 6. **Given** that I am a logged-out user
-   - **When** I try to navigate to the homepage at the `/` route
-   - **Then** I will be redirected to the `/login` route
+   - **When** I try to navigate to the homepage at the `/home` route
+   - **Then** I will be redirected to the `/` route
 
 ## Signup
 
@@ -65,7 +65,7 @@ via a signup form**, so that I can **access Code Hunt**.
 
 1. **Given** that I'm a user who has not signed up yet and
    - **When** I'm on the `/signup` route
-   - **Then** there will be a signup form with an email, username, and password
+   - **Then** there will be a signup form with an email, username, bio, and password
      field and a "Sign Up" button to submit the form.
 2. **When** I try to fill out the form with an email or username that already
    exists with a valid password and press Enter or press the "Sign Up" button
@@ -77,9 +77,9 @@ via a signup form**, so that I can **access Code Hunt**.
      `Password must be at least 6 characters long.`
 4. **When** I try to fill out the form with a valid email, username, and
    password and press Enter or press the "Sign Up" button
-   - **Then** I will be redirected to the homepage at the `/` route.
+   - **Then** I will be redirected to the homepage at the `/home` route.
 5. **Given** that I am a user that just signed up
-   - **When** I refresh the homepage at the `/` route
+   - **When** I refresh the homepage at the `/home` route
    - **Then** I will still be logged in
 
 ## Demo User
@@ -89,7 +89,9 @@ try out the site with a demo user login via a single button click on the login
 and signup form**, so that I can **access Code Hunt without having to go through
 the trouble of creating a new account**.
 
-...Questions and Acceptance Criteria
+### Questions
+
+### Acceptance Criteria
 
 ## Logout
 
