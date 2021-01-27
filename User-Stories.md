@@ -91,7 +91,14 @@ the trouble of creating a new account**.
 
 ### Questions
 
+- What will happen when I click on the demo user button?
+- What will the demo user see when they log in?
+
 ### Acceptance Criteria
+
+1. **Given** that I'm not logged in
+   - **When** I click the Demo link
+   - **Then** I will be rerouted to the /home path
 
 ## Logout
 
@@ -99,63 +106,36 @@ As a **logged-in user**, I want to **logout via a button on the navigation
 bar**, so that I can **hide my account information to the rest of the users
 on this device**.
 
-...Questions and Acceptance Criteria
+### Questions
 
-## See all the Chirps
+- How will a user be able to log out?
+- Where should the user be redirected after successfully logging out?
+- What will happen to the user's session when he/she successfully logs out?
+- What if the user hits the backspace button after successfully logging out?
 
-As a **logged-in user**, I want to **see all the chirps that users have made
-in Code Hunt as a list on the homepage**, so that I can **see what are on other
-users' minds**.
+### Acceptance Criteria
 
-...Questions and Acceptance Criteria
+1. **Given** that I'm a logged in user
+   - **When** When I'm on the /home or /profile route
+   - **Then** Then there will be a navigation bar at the top that will include a log out button for the user to click
+2. **Given** Given that I'm a user that has recently logged out
+   - **When** I try to click the back button to go to the previous page (/home or /profile route)
+   - **Then** Then I will be redirected to the / route, as my session expired when I logged out
 
-## Create a Chirp
+## User Home Page
 
-As a **logged-in user**, I want to **create a chirp via a form at the top of the
-homepage**, so that I can **tell others my current thoughts**.
+As a **logged-in user**, I want to **be able to see all the links**, so that I can **browse through them on Code Hunt**.
 
-...Questions and Acceptance Criteria
+### Questions
 
-## Edit a Chirp
+- How do I see all the links?
+- How do navigate to a link?
+- How will the links be organized?
+- What if I want to add a post?
 
-As a **logged-in user**, I want to **be able to edit my own chirp that I created
-and show others that I edited it**, so that I can **better convey my thoughts
-and let others know that my thoughts may have changed**.
+### Acceptance Criteria
 
-As a **logged-in user**, I want to **see if chirps that other users made have
-been edited**, so that I can **see if there was a difference in their original
-chirp**.
 
-...Questions and Acceptance Criteria
-
-## Delete a Chirp
-
-As a **logged-in user**, I want to **be able to delete my own chirp**, so that I
-can **retract my thoughts from the rest of the users so none of the users in
-Code Hunt can see it anymore, including myself**.
-
-...Questions and Acceptance Criteria
-
-## Like a Chirp
-
-As a **logged-in user**, I want to **be able to like a chirp**, so that I
-can **convey my appreciation for a chirp to all other users**.
-
-...Questions and Acceptance Criteria
-
-## Unlike a Chirp
-
-As a **logged-in user**, I want to **be able to unlike a chirp**, so that I
-can **retract my appreciation for a chirp to all the other users**.
-
-...Questions and Acceptance Criteria
-
-## See number of likes for a Chirp
-
-As a **logged-in user**, I want to **be able to see the number of likes for a
-single chirp**, so that I can **see how many other users liked this chirp**.
-
-...Questions and Acceptance Criteria
 
 ## User Profile Page
 
