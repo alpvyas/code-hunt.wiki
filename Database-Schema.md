@@ -2,7 +2,7 @@
 
 
 
-![Database Schema](https://files.slack.com/files-pri/T03GU501J-F01KXCEUC86/untitled__1_.png)
+![Code Hunt Database Schema](https://ibb.co/48gJ94D)
 
 
 
