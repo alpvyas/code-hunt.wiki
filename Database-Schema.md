@@ -1,11 +1,6 @@
 
 
 
-
-![Code Hunt Database Schema](https://ibb.co/48gJ94D)
-
-
-
 Schema for PostgreSQL using Sequelize ORM
 
 ## `Users`
