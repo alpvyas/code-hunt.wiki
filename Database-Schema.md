@@ -22,6 +22,8 @@ Schema for PostgreSQL using Sequelize ORM
 |createdAt|datetime|not null|
 |updatedAt|datetime|not null|
 
+* Sequelize `hasMany` `comments` association
+* Sequelize `hasMany` `videos` association
 
 ## `Comments`
 
@@ -33,6 +35,8 @@ Schema for PostgreSQL using Sequelize ORM
 |`createdAt`|datetime|not null|
 |`updatedAt`|datetime|not null|
 
+* Sequelize `belongsTo` `users` association
+* Sequelize `belongsTo` `videos` association
 
 ## `Videos`
 
@@ -47,6 +51,9 @@ Schema for PostgreSQL using Sequelize ORM
 |`createdAt`|datetime|not null|
 |`updatedAt`|datetime|not null|
 
+* Sequelize `hasMany` `comments` association
+* Sequelize `belongsTo` `users` association 
+* Sequelize `belongsTo` `languages`association
 
 ## `Languages`
 
@@ -54,3 +61,5 @@ Schema for PostgreSQL using Sequelize ORM
 |-|-|-|
 |`id`|integer|not null, primary key|
 |`name`|varchar(20)|not null|
+
+* Sequelize `hasMany` `videos` association 
