@@ -41,8 +41,8 @@ Schema for PostgreSQL using Sequelize ORM
 |`title`|varchar(30)|not null|
 |`description`|text|not null|
 |`link`|varchar(50)|unique, not null|
-|`languageId`|integer|unique, not null|
-|`userId`|integer|unique, not null|
+|`languageId`|integer|not null|
+|`userId`|integer|not null|
 |`createdAt`|datetime|not null|
 |`updatedAt`|datetime|not null|
 
