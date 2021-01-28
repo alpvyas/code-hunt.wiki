@@ -18,6 +18,7 @@ Schema for PostgreSQL using Sequelize ORM
 |`email`|varchar(20)|not null, unique|
 |`hashedPassword`|binary|not null|
 |`bio`|text|not null|
+|`username`|varchar(20)|not null, unique|
 |createdAt|datetime|not null|
 |updatedAt|datetime|not null|
 
