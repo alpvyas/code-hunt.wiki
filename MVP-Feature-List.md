@@ -8,7 +8,7 @@ Website Outline: https://imgur.com/a/JHfqbAE
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (creating and viewing Tasks)
 ## 3. Products
-* at top of all pages, navbar with link to home, searchbar, category select, post, profile
+* at top of all pages, navbar with link to home, searchbar, Programming language category select, post, profile
 * display links to video pages
 * renders all links at first
 * filters links specified by either category or search
