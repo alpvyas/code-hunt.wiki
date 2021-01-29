@@ -42,11 +42,9 @@
 - creates a new post
 - redirects to `posts/pid(pid is id of newly created post)`
 
-## `GET /posts/category/:id`
+## `GET /posts/search`
 
-- redirects to `/home` showing posts with only posts of certain category
-
-<!-- ## `GET /posts/search -->
+- renders index.pug template showing posts with only posts matching either category from drop down or from search term in search bar.
 
 ## `GET /posts/:pid`
 
