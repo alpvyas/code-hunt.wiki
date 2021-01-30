@@ -27,6 +27,7 @@ Schema for PostgreSQL using Sequelize ORM
 |`id`|integer|not null, primary key|
 |`body`|text|not null|
 |`userId`|integer|not null|
+|`videoId`|integer|not null|
 |`createdAt`|datetime|not null|
 |`updatedAt`|datetime|not null|
 
@@ -45,6 +46,7 @@ Schema for PostgreSQL using Sequelize ORM
 |`userId`|integer|not null|
 |`createdAt`|datetime|not null|
 |`updatedAt`|datetime|not null|
+
 
 * Sequelize `hasMany` `comments` association
 * Sequelize `belongsTo` `users` association 
