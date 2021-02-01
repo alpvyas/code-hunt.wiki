@@ -57,6 +57,6 @@ Schema for PostgreSQL using Sequelize ORM
 |**column name**|**data type**|**details**|
 |-|-|-|
 |`id`|integer|not null, primary key|
-|`name`|varchar(20)|not null|
+|`name`|varchar(20)|unique, not null|
 
 * Sequelize `hasMany` `videos` association 
