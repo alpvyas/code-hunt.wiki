@@ -60,3 +60,5 @@ Schema for PostgreSQL using Sequelize ORM
 |`name`|varchar(20)|unique, not null|
 
 * Sequelize `hasMany` `videos` association 
+
+### Migration order: Users-> Language -> Videos -> Comments
