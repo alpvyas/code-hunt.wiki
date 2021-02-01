@@ -10,7 +10,7 @@ Schema for PostgreSQL using Sequelize ORM
 |`id`|varchar(36)|not null, indexed, primary key|
 |`first_name`|varchar(20)|not null|
 |`last_name`|varchar(20)|not null|
-|`email`|varchar(50)|not null, unique|
+|`email`|varchar(255)|not null, unique|
 |`hashedPassword`|binary|not null|
 |`bio`|text|not null|
 |`username`|varchar(20)|not null, unique|
